@@ -1,5 +1,7 @@
 # CSA Security Controls Catalog
 
+> **Archived.** The Security Controls Catalog is now maintained at [CloudSecurityAlliance/security-control-catalog](https://github.com/CloudSecurityAlliance/security-control-catalog). This repository is read-only and kept for reference.
+
 A canonical, machine-readable catalog of technology-agnostic security controls
 and control metadata, maintained by the Cloud Security Alliance (CSA) Security
 Controls Catalog (SCC) — a subgroup of CSA's
